@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Parametr</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <div class="logo">parametr</div>
+                <div class="location-selector">
+                    <select>
+                        <option>БУТОВО, "АБЧ100500"</option>
+                    </select>
+                </div>
+                <div class="company-info">
+                    ОБЩЕСТВО С ОГРАНИЧЕННОЙ ОТВЕТСТВЕННОСТЬЮ "УПРАВЛЯЮЩАЯ КОМПАНИЯ "БУТОВО""
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="user-info">
+                    <span class="user-name">МИХЕЙЧЕНКО АНДРЕЙ ЮРЬЕВИЧ</span>
+                    <i class="fas fa-chevron-down"></i>
+                    <i class="fas fa-bell"></i>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <nav class="nav-menu">
+                    <div class="nav-item active">
+                        <i class="fas fa-home"></i>
+                        <span>ГЛАВНАЯ</span>
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-id-card"></i>
+                        <span>ПРОПУСКА</span>
+                        <span class="badge">13</span>
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-file-alt"></i>
+                        <span>ЗАЯВКИ</span>
+                        <span class="badge">51</span>
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-comments"></i>
+                        <span>ОБРАЩЕНИЯ</span>
+                        <span class="badge">31</span>
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-users"></i>
+                        <span>МОИ СОТРУДНИКИ</span>
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-cogs"></i>
+                        <span>УСЛУГИ И СЕРВИСЫ</span>
+                    </div>
+                    <div class="nav-item">
+                        <i class="fas fa-question-circle"></i>
+                        <span>ПОМОЩЬ</span>
+                    </div>
+                </nav>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="content">
+                <div class="welcome-section">
+                    <h1 class="welcome-title">С ВОЗВРАЩЕНИЕМ, АНДРЕЙ!</h1>
+                    <p class="welcome-subtitle">Собрали для вас все обновления за 10 августа</p>
+                </div>
+                
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Современные офисные здания">
+                    <div class="building-labels">
+                        <div class="label" style="top: 20%; left: 15%;">A19</div>
+                        <div class="label" style="top: 25%; left: 45%;">A21</div>
+                        <div class="label" style="top: 35%; left: 25%;">A1</div>
+                        <div class="label" style="top: 40%; left: 65%;">A17</div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Notifications Panel -->
+            <aside class="notifications-panel">
+                <div class="notifications-header">
+                    <h3>УВЕДОМЛЕНИЯ</h3>
+                    <button class="read-all-btn">ПРОЧИТАТЬ ВСЕ</button>
+                </div>
+                
+                <div class="notifications-list">
+                    <div class="notification-item">
+                        <div class="notification-text">Обращение № 33 успешно выполнено.</div>
+                        <div class="notification-date">8 АВГУСТА В 12:54</div>
+                    </div>
+                    
+                    <div class="notification-item">
+                        <div class="notification-text">Обращение № 43 успешно выполнено.</div>
+                        <div class="notification-date">8 АВГУСТА В 12:54</div>
+                    </div>
+                    
+                    <div class="notification-item">
+                        <div class="notification-text">Обращение № 44 успешно выполнено.</div>
+                        <div class="notification-date">8 АВГУСТА В 12:52</div>
+                    </div>
+                    
+                    <div class="notification-item">
+                        <div class="notification-text">Пропуск успешно удалён.</div>
+                        <div class="notification-date">11 ИЮЛЯ В 15:29</div>
+                    </div>
+                    
+                    <div class="notification-item">
+                        <div class="notification-text">Статус Вашей заявки сменился на "Формирование КП".</div>
+                        <div class="notification-date">30 ИЮНЯ В 17:19</div>
+                    </div>
+                </div>
+                
+                <div class="notifications-footer">
+                    <a href="#" class="all-notifications-link">ВСЕ УВЕДОМ</a>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
